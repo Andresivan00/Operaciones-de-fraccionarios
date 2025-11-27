@@ -1,2 +1,12 @@
-# Operaciones-de-fraccionarios
-Ejemplo educativo de POO en Python que implementa operaciones con fracciones usando una clase abstracta (ABC). Obliga a definir suma, resta, multiplicación y división, y muestra cómo crear y operar fracciones de forma limpia y estructurada. Ideal para aprender herencia, métodos abstractos y diseño de clases en Python.
+# Fracciones con Clases Abstractas en Python
+
+Ejemplo educativo de Programación Orientada a Objetos que implementa una clase **Fraccion** capaz de realizar las cuatro operaciones básicas (+, −, ×, ÷) utilizando una **clase abstracta** (`Numerica`) con `@abstractmethod`.
+
+### Qué hace el código
+- Define la interfaz `Numerica` que **obliga** a cualquier subclase a implementar los métodos `Sumar`, `Restar`, `Multiplicar` y `Dividir`.
+- La clase `Fraccion` hereda de `Numerica` y los implementa correctamente:
+  - Suma y resta con denominadores distintos
+  - Multiplicación directa
+  - División multiplicando por la inversa
+- Incluye un método `mostrar()` para imprimir la fracción.
+- Al final del archivo hay un pequeño programa de prueba con las fracciones **2/5** y **3/5** que muestra los resultados de cada operación.
